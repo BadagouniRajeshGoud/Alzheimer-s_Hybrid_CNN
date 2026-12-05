@@ -1,0 +1,12 @@
+Hybrid CNN–SVM Classification Report
+
+                      precision    recall  f1-score   support
+
+     Mild Impairment       0.99      0.98      0.98       179
+ Moderate Impairment       1.00      1.00      1.00        12
+       No Impairment       0.98      1.00      0.99       640
+Very Mild Impairment       0.99      0.98      0.99       448
+
+            accuracy                           0.99      1279
+           macro avg       0.99      0.99      0.99      1279
+        weighted avg       0.99      0.99      0.99      1279
